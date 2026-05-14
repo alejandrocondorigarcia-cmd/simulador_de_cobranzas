@@ -1,0 +1,12 @@
+# Yii2 ignore rules
+/runtime/*
+!/runtime/.gitkeep
+/web/assets/*
+!/web/assets/.gitkeep
+/vendor/*
+!/vendor/.gitkeep
+.env
+.env.local
+/.idea
+/.vscode
+*.log
